@@ -4,16 +4,15 @@
 
 ## Полный запуск
 
-1. Откройте терминал в папке репозитория и установите зависимости. Если окружение `dlnn_lab1` уже настроено, используйте его вместо создания нового.
+1. Откройте терминал в папке репозитория и установите зависимости.
 
    ```bash
    python3.12 -m venv .venv
    source .venv/bin/activate
    python -m pip install -r requirements.txt
-   python -m ipykernel install --user --name dlnn_lab1 --display-name "Python (dlnn_lab1)"
    ```
 
-2. Откройте `notebook.ipynb` в VS Code с расширением Jupyter и выберите ядро **Python (dlnn_lab1)**.
+2. Откройте `notebook.ipynb` в VS Code с расширением Jupyter и выберите ядро.
 3. Выполните все ячейки сверху вниз из папки репозитория. При первом запуске `torchvision` скачает Fashion-MNIST в `./data`. В конце ноутбук сохранит итоговую модель в `fashion_mnist_best.pt` и выведет метрики на тестовой выборке.
 
 Сохранённый прогон выполнен на CPU в `float32` с PyTorch 2.15.0 и torchvision 0.29.2. Seed разбиения — `11`, seed обучения — `29`.
